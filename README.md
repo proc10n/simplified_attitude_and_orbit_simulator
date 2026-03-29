@@ -6,7 +6,7 @@ I initially made this sim simply because the one I used for university was tied 
 
 Thing is, I'm at a point where I'm bottlenecked by my own knowledge of what an AOCS sim even needs to have. I can, for example, add J3+ purturbations or third body effects, but these would be so miniscule for the time horizon I'm using my sim for that it's pointless to do so. Should I change the sun ephemeris block for a hand coded algorithm taken from a book such as Meeus or Vallado? Maybe. But I'm not sure it is worthwhile. Likewise, I could add some new controller to the sim, like LQR or a Sliding Mode Controller, but my understanding is that, even though they do see some use, the quaternion feedback "PD" law is more ubiquitous.
 
-Also, I'm not sure wheter "huge simulink block diagram" is the way to go anymore. It's nice to show to other people, but I keep using more and more MATLAB Function blocks.
+Also, I'm not sure whether "huge simulink block diagram" is the way to go anymore. It's nice to show to other people, but I keep using more and more MATLAB Function blocks.
 
 So I think I'll leave it like this for now. When I have a better idea of what to do next, I'll come back.
 
