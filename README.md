@@ -1,6 +1,6 @@
 # Simplified Orbit and Attitude Simulator
 
-**Disclaimer (26/03/26):** I think the sim is in a good enough spot at the moment. It still has some rough edges, some stuff I vibe-coded with Claude because it was too boring, some new stuff too add (new controller, new estimators, orbit determination, etc.) but nothing really seems to be all that valueable at the moment.
+**Disclaimer (26/03/26):** I think the sim is in a good enough spot at the moment. It still has some rough edges, some stuff I vibe-coded with Claude because it was too boring, some new stuff too add (new controller, new estimators, orbit determination, etc.) but nothing really seems to be all that valuable at the moment.
 
 I initially made this sim simply because the one I used for university was tied to the CubeSat club I used to participate, so I wished to have something of my own (for projects, maybe papers eventually). They ended up being quite similar, though I think mine is more organized and runs better.
 
