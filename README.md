@@ -1,4 +1,4 @@
-# Simplified Orbit and Attitude Simulator
+# Simplified Attitude and Orbit Simulator
 
 **Disclaimer (26/03/26):** I think the sim is in a good enough spot at the moment. It still has some rough edges, some stuff I vibe-coded with Claude because it was too boring, some new stuff too add (new controller, new estimators, orbit determination, etc.) but nothing really seems to be all that valuable at the moment.
 
