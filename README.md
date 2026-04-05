@@ -77,6 +77,10 @@ https://github.com/user-attachments/assets/ab5ae276-bb23-49c4-9e57-d8ea0db3ccd7
 
 https://github.com/user-attachments/assets/fbc9a979-26e9-4426-9b4b-0f0f46871f7b
 
+## To-do
+
+- Fix target tracking trajectory geenration
+
 ## Notes
 
 Work in progress. Personal/academic project.
