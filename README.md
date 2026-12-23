@@ -8,13 +8,13 @@ Default scenario: 500 km sun-synchronous orbit, ground target at São Paulo.
 
 - **Orbit:** Two-body gravity + J2 perturbation
 - **Attitude dynamics:** Rigid body dynamics and quaternion kinematics. Perturbation torques: gravity gradient, aerodynamic drag, solar radiation pressure, residual magnetic dipole
-- **Environment:** IGRF-14, NRLMSISE-00, IAU-76 frame conversions, cylindrical eclipse, solar ephemeris
-- **Sensors:** Gyro (ADXRS453), magnetometer (PNI RM3100), sun sensor (NSS AQUILA-D02), star tracker (arcsec Sagitta) — all parameterized from datasheets
+- **Environment:** IGRF-14, NRLMSISE-00, IAU-76, cylindrical eclipse
+- **Sensors:** Gyro (ADXRS453), magnetometer (PNI RM3100), sun sensor (NSS AQUILA-D02), star tracker (arcsec Sagitta)
 - **Estimation:** MEKF (uses gyro, mag, sun sensor and star tracker), TRIAD
 - **Trajectory generation:** Inertial, nadir, sun pointing, ground target tracking
 - **Control:** Quaternion-feedback PD, B-dot detumbling
-- **Actuators:** Reaction wheels (DC motor model, Portescap 20ECF14, PI speed loop) / magnetorquers (NSS NCTR-M003)
-- **Visualization:** VTS export script (courtesy of Claude)
+- **Actuators:** Reaction wheels (Portescap 20ECF14) / magnetorquers (NSS NCTR-M003)
+- **Visualization:** VTS export script
 
 ## Requirements
 
